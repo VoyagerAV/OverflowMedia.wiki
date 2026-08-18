@@ -1,13 +1,13 @@
 This is the page for documenting all SOP's regarding propresenter. :D
 
-# Adding Content to ProPresenter
+# S1 - Adding Content to ProPresenter
 
-## How to Add the Bumper Video
+## S1.1 - Songs
 
-## How to Add songs
+## S1.2 - Bumper Video
 
-# Common Issues
+# S2 - Common Issues
 
-## Projector
+## S2.2 - Projector
 
-### The projector is not projecting what it should be!
+### S2.2.1 - The projector is not projecting what it should be!
