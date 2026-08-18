@@ -2,7 +2,13 @@ This is the page for documenting all SOP's regarding propresenter. :D
 
 # What do these things do?
 
+## Themes
 
+## Macros
+
+## Looks
+
+## 
 
 # Adding Content to ProPresenter
 
