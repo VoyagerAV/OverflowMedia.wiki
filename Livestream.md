@@ -7,6 +7,7 @@ This page is to document how to operate and what to do when things go wrong with
 
 
 # Cameras
+Overflow currently operates 3 manned cameras. 1 Camera on a tripod and two wireless.
 
 ## Specifics
 
