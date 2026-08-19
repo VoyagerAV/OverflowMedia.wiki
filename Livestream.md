@@ -13,7 +13,9 @@ Overflow currently operates 3 manned cameras. 1 Camera on a tripod and two wirel
 
 ### Camera 1
 
-* Blackmagic Design Studio Camera 4k w/ 100mm ENG lens
+* Blackmagic Design Studio Camera 4k
+* 100mm Servo lens
+* Tripod
 
 This is our center camera. Positioned in the middle of the rows closest to the back of the room. This camera is the most basic in operation but the most important shot out of the entire livestream. This camera is responsible for tracking the pastor during the message but also for getting shots of the lead vocalists during worship. 
 
@@ -23,7 +25,9 @@ This camera is an excellent starting spot for any new volunteers who may not hav
 
 ### Camera 2
 
-* Lumix G5 w/ 25mm lens on Hollyland Mars 4k Wireless Transmitter
+* Lumix G5
+* 25mm lens
+* Hollyland Mars 4k Wireless Transmitter
 
 
 
