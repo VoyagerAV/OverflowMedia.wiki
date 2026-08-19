@@ -33,5 +33,4 @@ This camera is an excellent starting spot for any new volunteers who may not hav
 # Diagrams
 
 ![alt](https://github.com/VoyagerAV/OverflowMedia/blob/main/Overflow%20DFW%20-%20Video%20Signal%20Diagram%20V1.png)
-
 Video Signal Path Diagram. This shows all of the ins and outs between the different video systems.
