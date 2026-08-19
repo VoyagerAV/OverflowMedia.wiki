@@ -25,6 +25,8 @@ This camera is an excellent starting spot for any new volunteers who may not hav
 
 ### Camera 2
 
+![alt](https://github.com/VoyagerAV/OverflowMedia/blob/main/Overflow%20Wireless%20Cameras.png)
+
 * Lumix G5
 * 25mm lens
 * Hollyland Mars 4k Wireless Transmitter
