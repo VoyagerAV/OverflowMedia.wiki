@@ -18,7 +18,7 @@ This camera is an excellent starting spot for any new volunteers who may not hav
 
 ### Camera 2
 
-Lumix G5 w/ 25mm lens on Hollyland Mars 4k Wireless Transmitter
+* Lumix G5 w/ 25mm lens on Hollyland Mars 4k Wireless Transmitter
 
 
 
