@@ -13,6 +13,8 @@ Overflow currently operates 3 manned cameras. 1 Camera on a tripod and two wirel
 
 ### Camera 1
 
+![alt](https://github.com/VoyagerAV/OverflowMedia/blob/main/Overflow%20Camera%201.png)
+
 * Blackmagic Design Studio Camera 4k
 * 100mm Servo lens
 * Tripod
