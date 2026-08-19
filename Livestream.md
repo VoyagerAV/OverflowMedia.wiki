@@ -4,7 +4,7 @@ This page is to document how to operate and what to do when things go wrong with
 
 # Video Switcher - Atem
 
-![alt](https://github.com/VoyagerAV/OverflowMedia/blob/main/Overflow%20DFW%20-%20Video%20Signal%20Diagram%20V1.png)
+
 
 # Cameras
 
@@ -29,3 +29,9 @@ This camera is an excellent starting spot for any new volunteers who may not hav
 ### Camera 3
 
 # Streaming
+
+# Diagrams
+
+![alt](https://github.com/VoyagerAV/OverflowMedia/blob/main/Overflow%20DFW%20-%20Video%20Signal%20Diagram%20V1.png)
+
+Video Signal Path Diagram. This shows all of the ins and outs between the different video systems.
