@@ -1,8 +1,10 @@
 This page is to document how to operate and what to do when things go wrong with the livestream
 
-![alt](https://github.com/VoyagerAV/OverflowMedia/blob/main/Overflow%20DFW%20-%20Video%20Signal%20Diagram%20V1.png)
+
 
 # Video Switcher - Atem
+
+![alt](https://github.com/VoyagerAV/OverflowMedia/blob/main/Overflow%20DFW%20-%20Video%20Signal%20Diagram%20V1.png)
 
 # Cameras
 
